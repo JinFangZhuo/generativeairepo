@@ -25,8 +25,8 @@ On GitHub, download the MP4 using **View raw** if the file opens without a playe
 Install Git, Node.js 24 LTS (minimum 22.19), pnpm 10.34.9 and Python 3. The demo invokes `python3` on Linux and macOS or `python` on Windows. Use Ubuntu or WSL for the full engine suite, which needs Unix process, filesystem and shell tools.
 
 ```bash
-git clone https://github.com/JinFangZhuo/generativeai.git
-cd generativeai
+git clone https://github.com/JinFangZhuo/generativeairepo.git
+cd generativeairepo
 npm install --global pnpm@10.34.9
 pnpm install --frozen-lockfile
 pnpm build
